@@ -1,0 +1,3922 @@
+{
+  "generated_at": "2026",
+  "foundation_metadata": {
+    "global_foundation_average": 4.33,
+    "total_students_monitored": 60,
+    "total_schools_monitored": 16
+  },
+  "analytics_aggregated": {
+    "schools_metrics": [
+      {
+        "school_name": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+        "total_students_registered": 13,
+        "school_average_calculated": 4.27,
+        "status_distribution": {
+          "Excelencia": 7,
+          "Satisfactorio": 2,
+          "Seguimiento": 3,
+          "Alerta Prioritaria": 1,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa Rural Obispo Emilio Botero Gonzales",
+        "total_students_registered": 5,
+        "school_average_calculated": 3.81,
+        "status_distribution": {
+          "Excelencia": 1,
+          "Satisfactorio": 0,
+          "Seguimiento": 3,
+          "Alerta Prioritaria": 1,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa San Luis",
+        "total_students_registered": 1,
+        "school_average_calculated": 4.71,
+        "status_distribution": {
+          "Excelencia": 1,
+          "Satisfactorio": 0,
+          "Seguimiento": 0,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa Técnico Industrial  Simona Duque",
+        "total_students_registered": 1,
+        "school_average_calculated": 4.8,
+        "status_distribution": {
+          "Excelencia": 1,
+          "Satisfactorio": 0,
+          "Seguimiento": 0,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa Técnico Industrial Jose Maria Cordoba",
+        "total_students_registered": 1,
+        "school_average_calculated": 4.1,
+        "status_distribution": {
+          "Excelencia": 0,
+          "Satisfactorio": 1,
+          "Seguimiento": 0,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa Ana Gómez de Sierra",
+        "total_students_registered": 1,
+        "school_average_calculated": 4.57,
+        "status_distribution": {
+          "Excelencia": 1,
+          "Satisfactorio": 0,
+          "Seguimiento": 0,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa Bernardo Uribe Londoño",
+        "total_students_registered": 3,
+        "school_average_calculated": 4.03,
+        "status_distribution": {
+          "Excelencia": 0,
+          "Satisfactorio": 2,
+          "Seguimiento": 1,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa Roman Gómez",
+        "total_students_registered": 10,
+        "school_average_calculated": 4.43,
+        "status_distribution": {
+          "Excelencia": 6,
+          "Satisfactorio": 3,
+          "Seguimiento": 1,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa Nuestra Señora del Pilar",
+        "total_students_registered": 2,
+        "school_average_calculated": 4.15,
+        "status_distribution": {
+          "Excelencia": 1,
+          "Satisfactorio": 0,
+          "Seguimiento": 1,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+        "total_students_registered": 11,
+        "school_average_calculated": 4.5,
+        "status_distribution": {
+          "Excelencia": 6,
+          "Satisfactorio": 4,
+          "Seguimiento": 1,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Instituo Regional Coredi",
+        "total_students_registered": 1,
+        "school_average_calculated": 4.8,
+        "status_distribution": {
+          "Excelencia": 1,
+          "Satisfactorio": 0,
+          "Seguimiento": 0,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa Rural Maria Del Rosario",
+        "total_students_registered": 4,
+        "school_average_calculated": 4.37,
+        "status_distribution": {
+          "Excelencia": 2,
+          "Satisfactorio": 1,
+          "Seguimiento": 1,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Instituto Regional Coredi",
+        "total_students_registered": 4,
+        "school_average_calculated": 4.5,
+        "status_distribution": {
+          "Excelencia": 3,
+          "Satisfactorio": 1,
+          "Seguimiento": 0,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa Santa Barbara",
+        "total_students_registered": 1,
+        "school_average_calculated": 4.52,
+        "status_distribution": {
+          "Excelencia": 1,
+          "Satisfactorio": 0,
+          "Seguimiento": 0,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "Institución Educativa Escuela Normal Superior Sagrada Familia",
+        "total_students_registered": 1,
+        "school_average_calculated": 3.7,
+        "status_distribution": {
+          "Excelencia": 0,
+          "Satisfactorio": 0,
+          "Seguimiento": 1,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 0
+        }
+      },
+      {
+        "school_name": "6 menciones de honor en total de todos los casos",
+        "total_students_registered": 1,
+        "school_average_calculated": null,
+        "status_distribution": {
+          "Excelencia": 0,
+          "Satisfactorio": 0,
+          "Seguimiento": 0,
+          "Alerta Prioritaria": 0,
+          "Sin Datos": 1
+        }
+      }
+    ],
+    "subjects_metrics": [
+      {
+        "subject_name": "Estadisticas y finanzas",
+        "global_average": 3.84,
+        "total_records": 7,
+        "failing_students_percentage": 28.6,
+        "critical_level": "Alto"
+      },
+      {
+        "subject_name": "Geomería",
+        "global_average": 4.06,
+        "total_records": 18,
+        "failing_students_percentage": 22.2,
+        "critical_level": "Alto"
+      },
+      {
+        "subject_name": "Humanidades",
+        "global_average": 4.11,
+        "total_records": 15,
+        "failing_students_percentage": 20.0,
+        "critical_level": "Alto"
+      },
+      {
+        "subject_name": "Lectura",
+        "global_average": 3.93,
+        "total_records": 15,
+        "failing_students_percentage": 20.0,
+        "critical_level": "Alto"
+      },
+      {
+        "subject_name": "Ingles",
+        "global_average": 4.29,
+        "total_records": 56,
+        "failing_students_percentage": 16.1,
+        "critical_level": "Medio"
+      },
+      {
+        "subject_name": "Tecnología e Informática",
+        "global_average": 4.32,
+        "total_records": 58,
+        "failing_students_percentage": 15.5,
+        "critical_level": "Medio"
+      },
+      {
+        "subject_name": "Ciencias Naturales",
+        "global_average": 4.26,
+        "total_records": 59,
+        "failing_students_percentage": 13.6,
+        "critical_level": "Medio"
+      },
+      {
+        "subject_name": "Catedra de la Paz",
+        "global_average": 4.27,
+        "total_records": 15,
+        "failing_students_percentage": 13.3,
+        "critical_level": "Medio"
+      },
+      {
+        "subject_name": "Dibujo Técnico",
+        "global_average": 4.31,
+        "total_records": 8,
+        "failing_students_percentage": 12.5,
+        "critical_level": "Medio"
+      },
+      {
+        "subject_name": "Etica y valores",
+        "global_average": 4.36,
+        "total_records": 59,
+        "failing_students_percentage": 11.9,
+        "critical_level": "Medio"
+      },
+      {
+        "subject_name": "Español",
+        "global_average": 4.22,
+        "total_records": 59,
+        "failing_students_percentage": 11.9,
+        "critical_level": "Medio"
+      },
+      {
+        "subject_name": "Matemáticas",
+        "global_average": 4.25,
+        "total_records": 59,
+        "failing_students_percentage": 10.2,
+        "critical_level": "Medio"
+      },
+      {
+        "subject_name": "Formación Pedagogica",
+        "global_average": 4.52,
+        "total_records": 11,
+        "failing_students_percentage": 9.1,
+        "critical_level": "Bajo"
+      },
+      {
+        "subject_name": "Educación Artistica",
+        "global_average": 4.34,
+        "total_records": 57,
+        "failing_students_percentage": 5.3,
+        "critical_level": "Bajo"
+      },
+      {
+        "subject_name": "Ciencias Sociales",
+        "global_average": 4.48,
+        "total_records": 59,
+        "failing_students_percentage": 5.1,
+        "critical_level": "Bajo"
+      },
+      {
+        "subject_name": "Educación Religiosa",
+        "global_average": 4.47,
+        "total_records": 59,
+        "failing_students_percentage": 3.4,
+        "critical_level": "Bajo"
+      },
+      {
+        "subject_name": "Educación Física",
+        "global_average": 4.45,
+        "total_records": 59,
+        "failing_students_percentage": 0.0,
+        "critical_level": "Bajo"
+      },
+      {
+        "subject_name": "Emprendimiento",
+        "global_average": 4.48,
+        "total_records": 2,
+        "failing_students_percentage": 0.0,
+        "critical_level": "Bajo"
+      },
+      {
+        "subject_name": "Ebanisteria",
+        "global_average": 4.2,
+        "total_records": 1,
+        "failing_students_percentage": 0.0,
+        "critical_level": "Bajo"
+      },
+      {
+        "subject_name": "Investigación",
+        "global_average": 4.55,
+        "total_records": 4,
+        "failing_students_percentage": 0.0,
+        "critical_level": "Bajo"
+      },
+      {
+        "subject_name": "Orientación electricidad 1",
+        "global_average": 3.8,
+        "total_records": 2,
+        "failing_students_percentage": 0.0,
+        "critical_level": "Bajo"
+      }
+    ]
+  },
+  "students_registry": [
+    {
+      "student_id": 1,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 1",
+      "grade_level": "Cuarto",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.6,
+        "group_average": 3.9,
+        "rank": 22,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Dibujo Técnico",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 2.2
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.3
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 3.6
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.1
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 2.8
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 2,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 2",
+      "grade_level": "Cuarto",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.7,
+        "group_average": 3.9,
+        "rank": 1,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Dibujo Técnico",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.8
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 3,
+      "school": "Institución Educativa Rural Obispo Emilio Botero Gonzales",
+      "name": "Estudiante 3",
+      "grade_level": "Cuarto",
+      "academic_status": "Alerta Prioritaria",
+      "metrics": {
+        "student_average": 3.25,
+        "group_average": null,
+        "rank": 8,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.2
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 3.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 4,
+      "school": "Institución Educativa San Luis",
+      "name": "Estudiante 4",
+      "grade_level": "Cuarto",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.71,
+        "group_average": 4.55,
+        "rank": 8,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.96
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.73
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.87
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.26
+          },
+          {
+            "subject_name": "Estadisticas y finanzas",
+            "grade": 4.35
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.35
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.35
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Emprendimiento",
+            "grade": 4.96
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 5,
+      "school": "Institución Educativa Rural Obispo Emilio Botero Gonzales",
+      "name": "Estudiante 5",
+      "grade_level": "Cuarto",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.8,
+        "group_average": null,
+        "rank": 1,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 3.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 6,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 6",
+      "grade_level": "Cuarto",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.7,
+        "group_average": 3.9,
+        "rank": 2,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Dibujo Técnico",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 7,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 7",
+      "grade_level": "Cuarto",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.7,
+        "group_average": 3.9,
+        "rank": 2,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Dibujo Técnico",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.7
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 8,
+      "school": "Institución Educativa Técnico Industrial  Simona Duque",
+      "name": "Estudiante 8",
+      "grade_level": "Cuarto",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.8,
+        "group_average": 3.9,
+        "rank": 1,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Dibujo Técnico",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 9,
+      "school": "Institución Educativa Técnico Industrial Jose Maria Cordoba",
+      "name": "Estudiante 9",
+      "grade_level": "Decimo",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.1,
+        "group_average": 3.6,
+        "rank": 2,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Dibujo Técnico",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 3.6
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 2.2
+          },
+          {
+            "subject_name": "Estadisticas y finanzas",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Ebanisteria",
+            "grade": 4.2
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 10,
+      "school": "Institución Educativa Ana Gómez de Sierra",
+      "name": "Estudiante 10",
+      "grade_level": "No informa",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.57,
+        "group_average": null,
+        "rank": 7,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Español",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.6
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 11,
+      "school": "Institución Educativa Bernardo Uribe Londoño",
+      "name": "Estudiante 11",
+      "grade_level": "No informa",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.14,
+        "group_average": null,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.1
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 12,
+      "school": "Institución Educativa Roman Gómez",
+      "name": "Estudiante 12",
+      "grade_level": "Octavo",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.6,
+        "group_average": 3.8,
+        "rank": 22,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.1
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 3.6
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.2
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.6
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 3.2
+          },
+          {
+            "subject_name": "Estadisticas y finanzas",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.6
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 13,
+      "school": "Institución Educativa Nuestra Señora del Pilar",
+      "name": "Estudiante 13",
+      "grade_level": "Octavo",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.7,
+        "group_average": null,
+        "rank": 11,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.6
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Estadisticas y finanzas",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.3
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 14,
+      "school": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+      "name": "Estudiante 14",
+      "grade_level": "Primero",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.9,
+        "group_average": 4.4,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Formación Pedagogica",
+            "grade": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 15,
+      "school": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+      "name": "Estudiante 15",
+      "grade_level": "Primero",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.75,
+        "group_average": null,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Formación Pedagogica",
+            "grade": 4.9
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 16,
+      "school": "Institución Educativa Roman Gómez",
+      "name": "Estudiante 16",
+      "grade_level": "Segundo",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.5,
+        "group_average": null,
+        "rank": 11,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.8
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 17,
+      "school": "Instituo Regional Coredi",
+      "name": "Estudiante 17",
+      "grade_level": "Segundo",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.8,
+        "group_average": null,
+        "rank": 2,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Investigación",
+            "grade": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 18,
+      "school": "Institución Educativa Rural Obispo Emilio Botero Gonzales",
+      "name": "Estudiante 18",
+      "grade_level": "Segundo",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.61,
+        "group_average": null,
+        "rank": 2,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.2
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 3.2
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 3.2
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 19,
+      "school": "Institución Educativa Roman Gómez",
+      "name": "Estudiante 19",
+      "grade_level": "Segundo",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.8,
+        "group_average": null,
+        "rank": 1,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 20,
+      "school": "Institución Educativa Rural Maria Del Rosario",
+      "name": "Estudiante 20",
+      "grade_level": "Septimo",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.78,
+        "group_average": null,
+        "rank": 1,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Español",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.7
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 21,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 21",
+      "grade_level": "Séptimo",
+      "academic_status": "Alerta Prioritaria",
+      "metrics": {
+        "student_average": 3.0,
+        "group_average": 3.0,
+        "rank": 13,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 2.6
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 2.8
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 2.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 2.9
+          },
+          {
+            "subject_name": "Español",
+            "grade": 2.9
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 2.8
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Estadisticas y finanzas",
+            "grade": 3.3
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 2.9
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 2.8
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 2.3
+          },
+          {
+            "subject_name": "Orientación electricidad 1",
+            "grade": 4.1
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 22,
+      "school": "Institución Educativa Rural Maria Del Rosario",
+      "name": "Estudiante 22",
+      "grade_level": "Sexto",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.9,
+        "group_average": 3.9,
+        "rank": 7,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 3.5
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 23,
+      "school": "Institución Educativa Rural Maria Del Rosario",
+      "name": "Estudiante 23",
+      "grade_level": "Sexto",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.7,
+        "group_average": 3.9,
+        "rank": 1,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.5
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 24,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 24",
+      "grade_level": "Tercero",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.6,
+        "group_average": 4.0,
+        "rank": 4,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 25,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 25",
+      "grade_level": "Tercero",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.8,
+        "group_average": 4.0,
+        "rank": 2,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.8
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 26,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 26",
+      "grade_level": "Tercero",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.9,
+        "group_average": 4.1,
+        "rank": 2,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 27,
+      "school": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+      "name": "Estudiante 27",
+      "grade_level": "Cuarto",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.4,
+        "group_average": 4.3,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Formación Pedagogica",
+            "grade": 4.2
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 28,
+      "school": "Instituto Regional Coredi",
+      "name": "Estudiante 28",
+      "grade_level": "Once",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.1,
+        "group_average": 4.2,
+        "rank": 13,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Investigación",
+            "grade": 3.8
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 29,
+      "school": "Institución Educativa Rural Maria Del Rosario",
+      "name": "Estudiante 29",
+      "grade_level": "Sexto",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.1,
+        "group_average": 3.99,
+        "rank": 5,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.3
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.3
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 3.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 30,
+      "school": "Institución Educativa Bernardo Uribe Londoño",
+      "name": "Estudiante 30",
+      "grade_level": "No especificado",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.35,
+        "group_average": null,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.6
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 31,
+      "school": "Institución Educativa Rural Obispo Emilio Botero Gonzales",
+      "name": "Estudiante 31",
+      "grade_level": "Segundo",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.5,
+        "group_average": null,
+        "rank": 3,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.2
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 3.2
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 32,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 32",
+      "grade_level": "Noveno",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.8,
+        "group_average": 3.5,
+        "rank": 1,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.3
+          },
+          {
+            "subject_name": "Dibujo Técnico",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Estadisticas y finanzas",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Orientación electricidad 1",
+            "grade": 3.5
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 33,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 33",
+      "grade_level": "Quinto",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.6,
+        "group_average": 3.7,
+        "rank": 23,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Dibujo Técnico",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 2.9
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 3.3
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.2
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.5
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 34,
+      "school": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+      "name": "Estudiante 34",
+      "grade_level": "Quinto",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.5,
+        "group_average": 4.2,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Formación Pedagogica",
+            "grade": 4.6
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 35,
+      "school": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+      "name": "Estudiante 35",
+      "grade_level": "Cuarto",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.4,
+        "group_average": 4.3,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 3.3
+          },
+          {
+            "subject_name": "Formación Pedagogica",
+            "grade": 4.6
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 36,
+      "school": "Institución Educativa Roman Gómez",
+      "name": "Estudiante 36",
+      "grade_level": "Quinto",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.8,
+        "group_average": 3.9,
+        "rank": 1,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.9
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 37,
+      "school": "Institución Educativa Bernardo Uribe Londoño",
+      "name": "Estudiante 37",
+      "grade_level": "Cuarto",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.6,
+        "group_average": null,
+        "rank": 4,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 3.2
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 3.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 38,
+      "school": "Institución Educativa Roman Gómez",
+      "name": "Estudiante 38",
+      "grade_level": "Decimo",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.2,
+        "group_average": 3.7,
+        "rank": 5,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.5
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 39,
+      "school": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+      "name": "Estudiante 39",
+      "grade_level": "Noveno",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.8,
+        "group_average": null,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Formación Pedagogica",
+            "grade": 4.8
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 40,
+      "school": "Institución Educativa Roman Gómez",
+      "name": "Estudiante 40",
+      "grade_level": "Cuarto",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.5,
+        "group_average": 4.2,
+        "rank": 10,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.4
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 41,
+      "school": "Institución Educativa Santa Barbara",
+      "name": "Estudiante 41",
+      "grade_level": "No informa",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.52,
+        "group_average": null,
+        "rank": 7,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Emprendimiento",
+            "grade": 4.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 42,
+      "school": "Instituto Regional Coredi",
+      "name": "Estudiante 42",
+      "grade_level": "Octavo",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.6,
+        "group_average": 4.3,
+        "rank": 4,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.9
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 43,
+      "school": "Institución Educativa Roman Gómez",
+      "name": "Estudiante 43",
+      "grade_level": "Segundo",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.8,
+        "group_average": 4.6,
+        "rank": 5,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 44,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 44",
+      "grade_level": "Tercero",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.3,
+        "group_average": 4.0,
+        "rank": 12,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.7
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 45,
+      "school": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+      "name": "Estudiante 45",
+      "grade_level": "Primero",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.8,
+        "group_average": 4.6,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Formación Pedagogica",
+            "grade": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 46,
+      "school": "Institución Educativa Roman Gómez",
+      "name": "Estudiante 46",
+      "grade_level": "Primero",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.4,
+        "group_average": 4.2,
+        "rank": 9,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.5
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 47,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 47",
+      "grade_level": "Primero",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.5,
+        "group_average": 4.1,
+        "rank": 17,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.4
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 48,
+      "school": "Instituto Regional Coredi",
+      "name": "Estudiante 48",
+      "grade_level": "Octavo",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.6,
+        "group_average": 4.3,
+        "rank": 4,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Investigación",
+            "grade": 4.5
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 49,
+      "school": "Institución Educativa Nuestra Señora del Pilar",
+      "name": "Estudiante 49",
+      "grade_level": "Segundo",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.6,
+        "group_average": null,
+        "rank": 4,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Estadisticas y finanzas",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.7
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 50,
+      "school": "Institución Educativa Técnico Industrial Simona Duque de Marinilla",
+      "name": "Estudiante 50",
+      "grade_level": "Tercero",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.3,
+        "group_average": 4.0,
+        "rank": 10,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Catedra de la Paz",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Humanidades",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Lectura",
+            "grade": 3.6
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Geomería",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.3
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 51,
+      "school": "Instituto Regional Coredi",
+      "name": "Estudiante 51",
+      "grade_level": "Octavo",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.7,
+        "group_average": 4.3,
+        "rank": 2,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Investigación",
+            "grade": 4.9
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 52,
+      "school": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+      "name": "Estudiante 52",
+      "grade_level": "Once",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.2,
+        "group_average": 3.9,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.8
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.5
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Formación Pedagogica",
+            "grade": 4.3
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 53,
+      "school": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+      "name": "Estudiante 53",
+      "grade_level": "Quinto",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.5,
+        "group_average": 4.2,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Formación Pedagogica",
+            "grade": 4.8
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 54,
+      "school": "Institución Educativa Rural Obispo Emilio Botero Gonzales",
+      "name": "Estudiante 54",
+      "grade_level": "Primero",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.9,
+        "group_average": null,
+        "rank": 2,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 55,
+      "school": "Institución Educativa Roman Gómez",
+      "name": "Estudiante 55",
+      "grade_level": "Segundo",
+      "academic_status": "Excelencia",
+      "metrics": {
+        "student_average": 4.7,
+        "group_average": null,
+        "rank": 4,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.9
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 5.0
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 5.0
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 56,
+      "school": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+      "name": "Estudiante 56",
+      "grade_level": "Octavo",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.4,
+        "group_average": 3.6,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.6
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.8
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 4.7
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.6
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 57,
+      "school": "Institución Educativa Escuela Normal Superior Rafael María Giraldo",
+      "name": "Estudiante 57",
+      "grade_level": "Octavo",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.9,
+        "group_average": 3.6,
+        "rank": null,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.0
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 3.2
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.4
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 3.6
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Español",
+            "grade": 4.0
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.3
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Formación Pedagogica",
+            "grade": 4.4
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 58,
+      "school": "Institución Educativa Roman Gómez",
+      "name": "Estudiante 58",
+      "grade_level": "Quinto",
+      "academic_status": "Satisfactorio",
+      "metrics": {
+        "student_average": 4.0,
+        "group_average": 3.9,
+        "rank": 16,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.1
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.2
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 4.4
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 59,
+      "school": "Institución Educativa Escuela Normal Superior Sagrada Familia",
+      "name": "Estudiante 59",
+      "grade_level": "Decimo",
+      "academic_status": "Seguimiento",
+      "metrics": {
+        "student_average": 3.7,
+        "group_average": 3.7,
+        "rank": 21,
+        "subjects_performance": [
+          {
+            "subject_name": "Ciencias Naturales",
+            "grade": 3.71
+          },
+          {
+            "subject_name": "Ciencias Sociales",
+            "grade": 3.4
+          },
+          {
+            "subject_name": "Etica y valores",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Educación Religiosa",
+            "grade": 4.5
+          },
+          {
+            "subject_name": "Educación Física",
+            "grade": 4.3
+          },
+          {
+            "subject_name": "Educación Artistica",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Español",
+            "grade": 3.6
+          },
+          {
+            "subject_name": "Ingles",
+            "grade": 3.9
+          },
+          {
+            "subject_name": "Matemáticas",
+            "grade": 3.7
+          },
+          {
+            "subject_name": "Tecnología e Informática",
+            "grade": 2.5
+          },
+          {
+            "subject_name": "Formación Pedagogica",
+            "grade": 3.1
+          }
+        ]
+      }
+    },
+    {
+      "student_id": 61,
+      "school": "6 menciones de honor en total de todos los casos",
+      "name": "Estudiante 61",
+      "grade_level": "No especificado",
+      "academic_status": "Sin Datos",
+      "metrics": {
+        "student_average": null,
+        "group_average": null,
+        "rank": null,
+        "subjects_performance": []
+      }
+    }
+  ]
+}
